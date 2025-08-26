@@ -1,0 +1,287 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding-top: 90px;
+}
+
+#header{
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 90px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: #f8f9fa;
+border-bottom: 1px solid #ddd;
+z-index: 1000;
+
+}
+
+#btns-header{
+display: flex;
+padding:  0px 30px;
+
+}
+
+#btns-header i{
+    padding-left: 50px;
+    padding-right: 7px;
+    padding-top: 13px;
+}
+
+#numberofbroduct{
+padding-right: 20px;
+padding-top: 10px;
+}
+
+#img-header{
+    height: 80px;
+    width: 90px;
+     /* background-color: blue; */
+    margin-left: 20px;
+  
+}
+
+#img-header img{
+height: 100%;
+width: 100%;
+ border-radius: 6px;
+}
+
+#btns-header button{
+padding: 8px 15px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-size: 15px;
+margin-left: 10px;
+transition: 0.3s;
+}
+
+#login-btn a{
+    color: white;
+    background-color: #007bff;
+}
+#login-btn a:hover{
+    background-color: #0056b3;
+}
+
+#register-btn{
+    background-color: white;
+    color: #007bff;
+    border: 1px solid #007bff;
+}
+
+#register-btn:hover{
+    background-color: #007bff;
+    color: white;
+}
+
+#search{
+    width: 100%;
+    height: 150px;
+}
+
+#btns-search{
+    display: flex;
+    padding-left:   400px;
+
+} 
+
+#btns-search input{
+    width: 500px;
+    margin: 0px 50px;
+    border-radius: 6px;
+    border: 0.5px solid grey;
+    background-color: #f8f9fa;
+    outline: none;
+    padding-left: 8px;
+    transition: 0.3s;
+}
+
+#btns-search input:hover{
+box-shadow: 10px 10px 15px   #5facff;
+ border: 1px solid #6ab2ff;
+}
+
+#btns-search button{
+    border-radius: 5px;
+    width: 100px;
+    border: none;
+    background-color: rgb(78, 69, 69);
+    color: white;
+}
+
+#btns-search button:hover{
+    background-color: #ddd;
+    color: blue;
+    transition: 0.3s;
+}
+
+#des-item{
+    text-align: center;
+}
+#des-item *{
+    cursor: pointer;
+}
+
+#products{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5rem;
+}
+
+#products img{
+    height: 270px;
+}
+
+
+
+.carts-products {
+ position: absolute;
+ transform: translate(-50px,0);
+ width: 200px;
+ top: 80px;
+ border: 1px solid green;
+text-align: center;
+padding: 12px;
+display: none;
+}
+
+#icon{
+    display: none;
+}
+
+/* //////////////////////////////////////////////////////////////////////////////////// */
+/* register */
+
+#register-form{
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+
+/* /////////////////////////////////////////////////////////////// */
+/* login */
+
+
+#login-form{
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* //////////////////////////////////////////////////////////////////////////////// */
+
+/* 
+#basic{
+
+
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+
+}
+
+
+#cart-card{
+
+border: 1px solid #ddd;
+border-radius: 8px;
+display: flex;
+align-items: center;
+padding: 15px;
+transition: 0.3s;
+}
+
+#cart-card:hover{
+    border-color: #e74c3c;
+}
+
+#cart-card img{
+width: 120px;
+height: 120px;
+object-fit: cover;
+border-radius: 10px;
+margin-right: 15px;
+
+}
+
+#card-info{
+
+    flex: 1;
+}
+#card-info h5{
+margin: 0;
+font-size: 18px;
+color: #222;
+
+}
+#card-info p{
+margin: 5px 0;
+color: #555;
+}
+
+.actions{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.actions .decrease,
+.actions .increase {
+    background-color: #f1f1f1;
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.2s;
+}
+
+
+.actions .decrease:hover ,
+.actions .increase:hover {
+    background-color: #ddd;
+}
+
+.actions .qunty{
+    min-width: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.actions .remove-btn{
+
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 5px 13px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+.actions .remove-btn:hover{
+    background-color: #c0392b;
+} */

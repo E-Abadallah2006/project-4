@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+     <link rel="stylesheet" href="css/cartproducts.css">
+    <link rel="stylesheet" href="css/all.css">
+</head>
+<body>
+    <head>
+<div id="header">
+
+<div id="img-header"> <img src="img/logo.jpg" alt=""> </div>
+
+<li><a href="index.html"> shopping  </a></li>
+
+<div id="btns-header">
+    <span  id="user" >  </span>
+    <!-- <i class="fas fa-cart-arrow-down"      id="icon"></i> -->
+    <!-- <span    style="display: none;" id="numberofbroduct" > </span> -->
+
+<!-- <div class="carts-products">
+<div> </div>
+<a href="cartproducts.html"> view All Products </a>
+</div> -->
+
+<!-- <button  id="login-btn" >   <a href="login.html">  Login   </a>  </button> -->
+<button id="register-btn" >   <a href="register.html"> Register </a> </button>
+<button  id="btnlogout" > LOgout </button>
+</div>    <!-- btns-header -->
+
+</div>    <!-- header -->
+    </head>
+<!-- /////////////////////////////////////////////////////////////////// -->
+<br>
+    <!-- <div id="search">
+<div id="btns-search">
+<input type="text"  placeholder="search..." >
+<button>search</button>
+
+
+</div><!-- btns-search -->
+    <!-- </div>   search --> -->
+
+<!-- ///////////////////////////////////////////////// -->
+<section class="section1">
+<div class="container"  id="basic">
+<div id="products"  >
+
+<div class="card  " style="width: 18rem;"  id="cart-card" >
+
+  <img src="img/blu de chanale.jpg" class="card-img-top" alt="...">
+
+  <div class="card-body"  id="card-info" >
+    <h5 class="card-title">Blu de chanal</h5>
+    <p class="card-text">price : 100$  </p>
+    <i class="far fa-heart"></i>
+    <!-- <a href="#" class="btn btn-primary">Add TO Cart</a> -->
+  </div> <!-- des-item -->
+
+<div class="actions">
+<button class="decrease"    onclick = "changequantity(1 , '-'  )   "        >       -           </button>
+<span class="quantity"> 1 </span>
+<button class="increase"     onclick = "changequantity(1 , '+'  )   "       >                 +       </button>
+<button class="remove-btn"  onclick="Remove(1)"  > Remove Frome Cart </button>
+</div>  
+
+
+</div>  <!-- product-item -->
+
+</div><!-- products -->
+
+</div><!-- container -->
+<br> <br><br>
+
+<div class="totalprice">
+
+<h2>totalprice:  $</h2>
+<div class="cash">  </div>
+
+</div>
+
+
+</section>
+<!-- /////////////////////////////////////////////////////// -->
+<section class="section2">
+
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/cartproducts.js"  ></script>
+</body>
+</html>
